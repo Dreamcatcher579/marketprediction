@@ -1,0 +1,9 @@
+{
+  "model_name": "nhits",
+  "input_size": 32,
+  "h": 4,
+  "max_steps": 2000,
+  "freq": "1h",
+  "n_stacks": 3,
+  "n_blocks": 1
+}
